@@ -1,0 +1,19 @@
+---
+title: "Coming from OpenLegion v1"
+description: "Find the archived manual for an existing fleet and the starting points for the hosted App and Platform."
+---
+
+The v1 manual describes a fleet installed on your machine or provisioned on a dedicated server. If you are maintaining such an installation, the configuration, commands and dashboard instructions for that release are preserved in the [archived v1 documentation](https://github.com/openlegion-ai/docs/tree/0de25f57ec69b43a91cd2a23312abc42071c575e).
+
+## Where to start in the hosted products
+
+| What you did in v1 | Where it belongs today |
+| --- | --- |
+| Opened a fleet dashboard to assign work | Sign in to the App and choose the agent you want to work with. [Run your first task.](/app/quickstart) |
+| Asked the operator to configure a worker or schedule | Use **New agent** in the App. Edit the agent's instructions or schedule in its chat. [Manage agents and schedules.](/app/agents-and-schedules) |
+| Added an account or local MCP server in a config file | Use **Apps** for a personal connection. Developers declare allowed apps in a template and can expose their own functions as signed tools. [App connections](/app/connections-and-approvals) · [Platform tools](/platform/identity-and-tools) |
+| Provisioned a server for a customer | Create a hosted workspace from a versioned template using your customer ID. [Platform resource model.](/platform/how-it-works) |
+| Set a budget on a fleet | In the App, check your plan and daily limit. In an integration, set workspace caps and a per-run budget. [App limits](/app/plans-and-limits) · [Platform usage](/platform/usage-and-launch) |
+| Ran the Python CLI or edited mesh configuration | The Platform developer kit uses TypeScript and the `openlegion` npm CLI. [Build a test integration.](/platform/quickstart) |
+
+For v1-specific procedures, including Docker setup, chat-channel pairing, the browser service and the agent wallet, use the manual for your installed release. The hosted quickstarts begin with an App invitation or a Platform developer organization. They describe setting up a new workspace. [v1 self-hosting](https://github.com/openlegion-ai/docs/blob/0de25f57ec69b43a91cd2a23312abc42071c575e/self-hosting.mdx) · [v1 feature guides](https://github.com/openlegion-ai/docs/tree/0de25f57ec69b43a91cd2a23312abc42071c575e/features)

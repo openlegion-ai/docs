@@ -1,63 +1,26 @@
 ---
-title: "OpenLegion"
-description: "Container-isolated multi-agent runtime — managed or self-hosted"
+title: "OpenLegion documentation"
+sidebarTitle: "Choose your product"
+description: "Work with your own agents in OpenLegion App, or build agents into your product with OpenLegion Platform."
 ---
 
-## What is OpenLegion?
-
-OpenLegion is a **container-isolated multi-agent runtime**. Every agent runs in its own Docker container with private memory, tools, schedule, and budget — coordinated through a SQLite-backed blackboard, pub/sub events, and a structured handoff protocol. Fleet model — no CEO agent.
-
-API keys never leave the mesh — agents proxy LLM calls through a credential vault and never see secrets. Chat with your fleet via **Telegram**, **Discord**, **Slack**, **WhatsApp**, **Webhook**, or the CLI REPL. Monitor everything from the engine dashboard (`Chat / Work / Team / Settings`).
-
-No LangChain. No Redis. No Kubernetes. No CEO agent. 100+ LLM providers via LiteLLM.
-
-## Get started
-
 <CardGroup cols={2}>
-  <Card title="Managed Hosting" icon="cloud" href="/quickstart" horizontal>
-    Sign up at app.openlegion.ai and get a dedicated agent fleet running in ~5-12 minutes. No infrastructure to manage.
+  <Card title="OpenLegion App" icon="comment" href="/app/quickstart">
+    Give your Assistant a task, review its work and come back to a finished file. Start with your invited email address.
   </Card>
-  <Card title="Self-Hosted" icon="server" href="/self-hosting" horizontal>
-    Clone the repo and run on your own machine. Full control, no account needed.
+  <Card title="OpenLegion Platform" icon="code" href="/platform/quickstart">
+    Put an agent inside your own product. Start in test mode and watch it call a function on behalf of a customer.
   </Card>
 </CardGroup>
 
-## Why OpenLegion?
+The App is built on the Platform. For example, in the App you can ask your Assistant to email you a summary and review the proposed message in chat. As a Platform developer, you decide which functions your agents can call, which calls require approval and where your customers see the result.
 
-<CardGroup cols={2}>
-  <Card title="Security by Architecture" icon="shield">
-    Agents run as UID 1000 in cap-dropped, read-only Docker containers with 384 MB RAM / 0.15 CPU defaults. API keys live in a mesh-tier credential vault — agents never see them. Defense-in-depth across container isolation, vault proxy, SSRF guard, AST-validated skills, per-agent budgets, and rate-limit categories.
-  </Card>
-  <Card title="Fleet Model — No CEO Agent" icon="diagram-project">
-    Agents coordinate through a SQLite-backed blackboard (with atomic CAS), pub/sub events, per-agent FIFO lanes, and a structured handoff protocol. No LLM "router" decides what runs next.
-  </Card>
-  <Card title="Cost Controls" icon="dollar-sign">
-    Per-agent and per-project LLM cost ledger enforces daily ($10 default) and monthly ($200 default) USD caps before each request. CAPTCHA spend ledger tracked separately in millicents.
-  </Card>
-  <Card title="Self-Improving Agents" icon="brain">
-    Agents learn from tool failures and user corrections — `errors.md` and `corrections.md` auto-inject each session. Agents can write their own Python skills at runtime (AST-validated against 23 forbidden imports / 16 forbidden calls / 11 forbidden attrs, max 10K chars) and hot-reload them.
-  </Card>
-  <Card title="Multi-Channel" icon="comments">
-    Connect agents to Telegram, Discord, Slack, WhatsApp, Webhooks, and the CLI REPL. Engine dashboard provides chat, kanban, agent grid, and settings surfaces.
-  </Card>
-  <Card title="100+ LLM Providers" icon="plug">
-    Routed via LiteLLM (100+ providers). 15 system-tier providers are natively supported with mesh-managed keys; failover chains with per-model health tracking and exponential cooldown.
-  </Card>
-</CardGroup>
+| If you came here to… | Start here |
+| --- | --- |
+| Connect your calendar or review a request from your Assistant | [Connect accounts and approve actions](/app/connections-and-approvals) |
+| Give a Researcher a job or repeat a task each week | [Agents and schedules](/app/agents-and-schedules) |
+| See your personal plan or change your daily limit | [App plans and spending limits](/app/plans-and-limits) |
+| Give each customer a separate workspace in your product | [How the Platform runs an agent](/platform/how-it-works) |
+| Find a REST route, SDK example, CLI command or error | [Platform developer reference](/platform/reference) |
 
-## Explore the docs
-
-<CardGroup cols={2}>
-  <Card title="Managed Hosting" icon="cloud" href="/managed/overview">
-    Dedicated VPS, custom subdomain, automatic provisioning, and subscription management.
-  </Card>
-  <Card title="Architecture" icon="sitemap" href="/concepts/architecture">
-    Trust zones, mesh host, agent containers, and the browser service.
-  </Card>
-  <Card title="Coordination" icon="diagram-project" href="/features/coordination">
-    Blackboard, pub/sub, lanes, handoffs, and fleet templates.
-  </Card>
-  <Card title="Configuration" icon="gear" href="/reference/configuration">
-    Agents, permissions, mesh settings, and environment variables.
-  </Card>
-</CardGroup>
+Maintaining an installation of the original self-hosted runtime? [Find the v1 manual and the guide to what changed.](/previous-system)
