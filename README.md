@@ -1,56 +1,36 @@
-# OpenLegion Docs
+# OpenLegion documentation
 
-Documentation site for [OpenLegion](https://github.com/openlegion-ai/openlegion) — the container-isolated AI agent framework.
+This repository powers the public Mintlify documentation for two products. OpenLegion App is the workspace where a person gives agents work. OpenLegion Platform is the hosted engine developers integrate into their own products. [Documentation site](https://docs.openlegion.ai)
 
-**Live:** [docs.openlegion.ai](https://docs.openlegion.ai)
-**Landing:** [openlegion.ai](https://openlegion.ai)
-**Engine:** [github.com/openlegion-ai/openlegion](https://github.com/openlegion-ai/openlegion)
+| Content | Location |
+| --- | --- |
+| Product chooser and help for readers of the v1 manual | [Home](index.mdx) · [Previous system](previous-system.mdx) |
+| Task-oriented guides for people using the App | [App quickstart](app/quickstart.mdx) · [All App pages](app/) |
+| Platform onboarding and integration guides | [Platform quickstart](platform/quickstart.mdx) · [All Platform pages](platform/) |
+| Navigation, product sign-in links and redirects from the v1 site | [Mintlify configuration](docs.json) |
 
-Powered by [Mintlify](https://mintlify.com).
+## Updating product information
 
-## Contents
+The App guides were checked against deployed release 5 (`openlegion-ai/app@25280ad`), including its sign-in flow, agent template, plan table, chat and settings. Verify availability against the deployed App as well as the implementation. The default branch, a feature branch and the deployed release can differ. The App sign-in link uses the deployment alias verified for invited users.
 
-- **Getting Started** — Overview, quickstart guide
-- **Concepts** — Architecture, security model
-- **Features** — Agents, workflows, memory, triggering, channels, dashboard, MCP, cost tracking
-- **Reference** — CLI commands, configuration, all 47 built-in agent tools
+The Platform guides were checked against release 25 (`openlegion-ai/platform@8253d9614`) and the public developer docs. The engine publishes the detailed API, tool, CLI, error and template references. Link to those pages so a change to the API reaches readers from both sites. [Platform reference index](https://platform.openlegion.ai/docs)
 
-## Development
+The v1 manual is preserved at commit `0de25f5`. A retired URL should redirect to a current page that serves the same need, or to the version guide for features specific to the original runtime. [Archived documentation](https://github.com/openlegion-ai/docs/tree/0de25f57ec69b43a91cd2a23312abc42071c575e)
 
-Install the Mintlify CLI to preview docs locally:
+## Local preview
 
-```bash
-npm i -g mint
-mint dev             # http://localhost:3000
+Run Mintlify from the repository root.
+
+```sh
+npx mint@latest dev
 ```
 
-## Structure
+Open the local address printed by the CLI. Before publishing, validate the configuration and MDX, check internal links and follow an old bookmark from each former navigation group.
 
+```sh
+npx mint@latest validate
+npx mint@latest broken-links
 ```
-├── docs.json                — Mintlify configuration and navigation
-├── index.mdx                — Landing page
-├── quickstart.mdx           — Installation and setup guide
-├── concepts/
-│   ├── architecture.mdx     — Trust zones, mesh host, containers
-│   └── security.mdx         — 6-layer defense model
-├── features/
-│   ├── agents.mdx           — Agent containers, task/chat modes
-│   ├── workflows.mdx        — Deterministic DAG orchestration
-│   ├── memory.mdx           — 5-layer memory system
-│   ├── triggering.mdx       — Cron, heartbeats, webhooks, watchers
-│   ├── channels.mdx         — Telegram, Discord, Slack, WhatsApp
-│   ├── dashboard.mdx        — Real-time web monitoring UI
-│   ├── mcp.mdx              — Model Context Protocol integration
-│   └── cost-tracking.mdx    — Per-agent budget enforcement
-└── reference/
-    ├── cli.mdx              — CLI and REPL command reference
-    ├── configuration.mdx    — Config files and environment variables
-    └── agent-tools.mdx      — All 47 built-in tools
-```
-
-## Contributing
-
-Found an error or something missing? Issues and pull requests welcome.
 
 ## License
 

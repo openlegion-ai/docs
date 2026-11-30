@@ -1,0 +1,27 @@
+---
+title: "App plans and spending limits"
+sidebarTitle: "Plans and limits"
+description: "Check which plan is active, see credit usage and understand why a new task may have to wait."
+---
+
+Open **Settings → Account → See plans** to see the plan in effect for your workspace. App access is by invitation and billing is currently in test mode. The plan details below describe what invited testers see.
+
+| Plan | Monthly credits | Agent settings |
+| --- | ---: | --- |
+| No plan | 0 | An active plan is required to start work. You can still open your workspace and check your plan. |
+| Plus | 10,000 | Fast and Thorough |
+| Pro | 30,000 | Fast and Thorough, plus the option to use your own Anthropic or OpenAI model key |
+
+The Plans screen shows the price associated with each test plan and when a plan change would take effect. A Platform developer organization has its own credit pool and limits. [Platform usage and launch](/platform/usage-and-launch)
+
+## Set a daily limit
+
+In **Settings → Spending limit**, compare credits used today with credits used this month. Your plan sets the monthly allowance. To set a daily cap, enter a whole number in **Each day, up to (credits)** and choose **Save limit**. The information beside the heading gives the reset times and any credits currently set aside.
+
+A task reserves enough credits for one run before it starts. In this App release, Fast reserves 100 credits and Thorough reserves 250. The unused portion becomes available when the task finishes. For example, with 150 credits left today, a Fast task can fit while a Thorough task needs more room.
+
+If a task stops at a limit, follow **See your limits in Settings**. Check whether it is today's cap or the monthly allowance, and when it resets. If other tasks are using the available credits, let them finish before you try again.
+
+## Use your own model key on Pro
+
+Open the model key control in **Settings** to save or remove a key. With your key active, the provider bills your account for the agent's model calls. Memory and other platform work can still use credits, and a run still needs available credits to start. If a plan change disables your key, the App keeps it encrypted and offers to remove it.

@@ -8,65 +8,63 @@
     "dark": "#1D4ED8"
   },
   "favicon": "/favicon.ico",
-  "banner": {
-    "content": "These docs cover OpenLegion v1, the self-hosted runtime. OpenLegion has been rebuilt as a hosted platform, now in private beta: [openlegion.ai](https://www.openlegion.ai).",
-    "dismissible": false
-  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Start here",
         "groups": [
           {
-            "group": "Getting Started",
+            "group": "OpenLegion",
             "pages": [
               "index",
-              "quickstart",
-              "self-hosting"
-            ]
-          },
-          {
-            "group": "Managed Hosting",
-            "pages": [
-              "managed/overview",
-              "managed/plans",
-              "managed/dashboard"
-            ]
-          },
-          {
-            "group": "Concepts",
-            "pages": [
-              "concepts/architecture",
-              "concepts/security"
-            ]
-          },
-          {
-            "group": "Features",
-            "pages": [
-              "features/agents",
-              "features/operator",
-              "features/coordination",
-              "features/memory",
-              "features/triggering",
-              "features/channels",
-              "features/browser",
-              "features/wallet",
-              "features/dashboard",
-              "features/mcp",
-              "features/cost-tracking"
+              "previous-system"
             ]
           }
         ]
       },
       {
-        "tab": "Reference",
+        "tab": "OpenLegion App",
         "groups": [
           {
-            "group": "Reference",
+            "group": "Getting started",
             "pages": [
-              "reference/cli",
-              "reference/configuration",
-              "reference/agent-tools"
+              "app/quickstart"
+            ]
+          },
+          {
+            "group": "Working with agents",
+            "pages": [
+              "app/chat-and-files",
+              "app/connections-and-approvals",
+              "app/agents-and-schedules"
+            ]
+          },
+          {
+            "group": "Your account",
+            "pages": [
+              "app/plans-and-limits",
+              "app/settings-and-data"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "OpenLegion Platform",
+        "groups": [
+          {
+            "group": "Build an integration",
+            "pages": [
+              "platform/quickstart",
+              "platform/how-it-works",
+              "platform/identity-and-tools"
+            ]
+          },
+          {
+            "group": "Run your integration",
+            "pages": [
+              "platform/events-and-recovery",
+              "platform/usage-and-launch",
+              "platform/reference"
             ]
           }
         ]
@@ -79,8 +77,14 @@
   },
   "navbar": {
     "links": [
-      { "label": "Website", "href": "https://openlegion.ai" },
-      { "label": "GitHub", "href": "https://github.com/openlegion-ai/openlegion" }
+      {
+        "label": "App sign-in",
+        "href": "https://openlegion-app.vercel.app/sign-in"
+      },
+      {
+        "label": "Platform console",
+        "href": "https://platform.openlegion.ai/sign-in?for=developers"
+      }
     ]
   },
   "contextual": {
@@ -95,8 +99,113 @@
   },
   "footer": {
     "socials": {
-      "github": "https://github.com/openlegion-ai/openlegion",
+      "github": "https://github.com/openlegion-ai/docs",
       "x": "https://twitter.com/openlegion_ai"
+    },
+    "links": [
+      {
+        "header": "Documentation",
+        "items": [
+          {
+            "label": "Platform developer reference",
+            "href": "/platform/reference"
+          },
+          {
+            "label": "Previous system (v1)",
+            "href": "/previous-system"
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/concepts/architecture",
+      "destination": "/platform/how-it-works"
+    },
+    {
+      "source": "/concepts/security",
+      "destination": "/platform/identity-and-tools"
+    },
+    {
+      "source": "/development",
+      "destination": "https://github.com/openlegion-ai/docs#local-preview"
+    },
+    {
+      "source": "/features/agents",
+      "destination": "/app/agents-and-schedules"
+    },
+    {
+      "source": "/features/browser",
+      "destination": "/previous-system"
+    },
+    {
+      "source": "/features/channels",
+      "destination": "/previous-system"
+    },
+    {
+      "source": "/features/coordination",
+      "destination": "/previous-system"
+    },
+    {
+      "source": "/features/cost-tracking",
+      "destination": "/platform/usage-and-launch"
+    },
+    {
+      "source": "/features/dashboard",
+      "destination": "/app/chat-and-files"
+    },
+    {
+      "source": "/features/mcp",
+      "destination": "/platform/identity-and-tools"
+    },
+    {
+      "source": "/features/memory",
+      "destination": "/app/settings-and-data"
+    },
+    {
+      "source": "/features/operator",
+      "destination": "/previous-system"
+    },
+    {
+      "source": "/features/triggering",
+      "destination": "/app/agents-and-schedules"
+    },
+    {
+      "source": "/features/wallet",
+      "destination": "/previous-system"
+    },
+    {
+      "source": "/managed/dashboard",
+      "destination": "/app/plans-and-limits"
+    },
+    {
+      "source": "/managed/overview",
+      "destination": "/previous-system"
+    },
+    {
+      "source": "/managed/plans",
+      "destination": "/app/plans-and-limits"
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/app/quickstart"
+    },
+    {
+      "source": "/reference/agent-tools",
+      "destination": "https://platform.openlegion.ai/docs/platform-tools"
+    },
+    {
+      "source": "/reference/cli",
+      "destination": "https://platform.openlegion.ai/docs/cli"
+    },
+    {
+      "source": "/reference/configuration",
+      "destination": "https://platform.openlegion.ai/docs/template-spec"
+    },
+    {
+      "source": "/self-hosting",
+      "destination": "/previous-system"
     }
-  }
+  ]
 }

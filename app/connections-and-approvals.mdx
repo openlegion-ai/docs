@@ -1,0 +1,29 @@
+---
+title: "Connect accounts and approve actions"
+sidebarTitle: "Connections and approvals"
+description: "Grant access to Calendar and Drive, manage a custom server and decide what an agent may do."
+---
+
+Signing in to the App opens your workspace. Connecting Google gives an agent permission to work with your Calendar and Drive. You can do this when the Assistant first needs the account.
+
+## Connect an account
+
+1. Ask the Assistant “What's on my calendar this week?” Choose **Connect** on its request, or open **Apps** and choose Google under **Available**.
+2. Choose the Google account that holds the information you want the Assistant to use. Review the requested permissions and complete consent.
+3. Return to the chat to see the answer. To check which account you connected, open **Apps → Connected**.
+
+When an account needs your permission again, choose **Reconnect** and complete consent. To remove the agent's access, choose **Disconnect** in **Apps**.
+
+### Add your own MCP server
+
+If you run a compatible remote Model Context Protocol (MCP) server, use **Add your own** on the Apps page. Enter its HTTPS address and complete the connection steps. The server appears under **Connected**. Every call to a tool on a server you add this way asks for your approval, including reads.
+
+## Decide on a proposed action
+
+Try asking the Assistant to email you a summary of a brief. This sends to your own sign-in address. The card shows the proposed subject and message so you can read what would leave the chat.
+
+- **Approve** allows that specific action. Look for the result in the conversation to confirm the send completed.
+- **Reject** drops the proposal. To change the wording, reject it, describe your edit and review the new request.
+- If a request has expired, ask the Assistant again to get a fresh proposal. If you approve while the agent is paused, resume it from the menu beside its name.
+
+When an agent asks for an API key, use the secure form it opens. Keep the value out of the conversation. A connection request grants access to an account. An approval authorizes the particular action on its card.
