@@ -1,27 +1,61 @@
 ---
 title: "App plans and spending limits"
 sidebarTitle: "Plans and limits"
-description: "Check which plan is active, see credit usage and understand why a new task may have to wait."
+description: "Choose a plan, see how many credits you've used, set a daily limit and change or cancel your plan."
 ---
 
-Open **Settings → Account → See plans** to see the plan in effect for your workspace. App access is by invitation and billing is currently in test mode. The plan details below describe what invited testers see.
+The App has two paid plans. There's no free plan or trial: your agents run only while you have a plan.
 
-| Plan | Monthly credits | Agent settings |
-| --- | ---: | --- |
-| No plan | 0 | An active plan is required to start work. You can still open your workspace and check your plan. |
-| Plus | 10,000 | Fast and Thorough |
-| Pro | 30,000 | Fast and Thorough, plus the option to use your own Anthropic or OpenAI model key |
+| Plan | Price | Credits each month | What's included |
+| --- | ---: | ---: | --- |
+| Plus | $20 a month | 10,000 | Fast and Thorough models |
+| Pro | $50 a month | 30,000 | Fast and Thorough models, and your own Anthropic or OpenAI key |
 
-The Plans screen shows the price associated with each test plan and when a plan change would take effect. A Platform developer organization has its own credit pool and limits. [Platform usage and launch](/platform/usage-and-launch)
+Credits pay for the work your agents do. An everyday request on Fast uses about 3 credits, often less. A researched report on Thorough, saved as a file, uses about 100 to 150. What a task uses depends on the task.
+
+## Get a plan
+
+1. Open **Settings**. Under **Account**, choose **See plans**.
+2. Choose **Get Plus** or **Get Pro**. The page says what you'll pay before you go on: the price now, then again each month on the same day until you cancel.
+3. Pay on the checkout page. When you come back, the Plans page says "Thanks. Your plan is on."
+
+Without a plan, your agents are paused and the chat shows "Your agents run once you have a plan." When a plan starts, the agents the App paused start again. An agent you paused yourself stays paused.
+
+## Change or cancel your plan
+
+Open **Settings → Account → See plans**.
+
+- **Move to Pro** starts Pro right away, and your month of credits starts again that day. You pay $50 now, less what's left of your month of Plus.
+- **Move to Plus** keeps Pro until your renewal date, then switches you to Plus at $20 a month. To undo it before then, choose **Keep Pro**.
+- **Card, invoices or cancel** opens the billing page where you can update your card, download invoices or cancel. When you cancel, the Plans page shows the date your plan ends. You aren't charged again.
+
+If a payment is declined, your plan turns off until you update your card. Choose **Update your card** on the Plans page. Your plan comes back on as soon as the card is updated.
+
+## When you reach a limit
+
+Your plan sets your credits for the month. You can also set a daily limit. When either one is used up, new work doesn't start until it resets. You can't buy extra credits.
+
+If a task stops at a limit, the chat says which limit and when it resets. Follow **See your limits in Settings** to check. If other tasks are using credits right now, let them finish and try again.
+
+Before a task starts, it sets aside up to 100 credits on Fast or 250 on Thorough. Anything it doesn't use comes back when it finishes. So with 150 credits left today, a Fast task can start but a Thorough task can't. If the agent uses a browser, the browser is charged by the minute on top of that. [Browser costs](/app/browser#what-the-browser-costs)
 
 ## Set a daily limit
 
-In **Settings → Spending limit**, compare credits used today with credits used this month. Your plan sets the monthly allowance. To set a daily cap, enter a whole number in **Each day, up to (credits)** and choose **Save limit**. The information beside the heading gives the reset times and any credits currently set aside.
+1. Open **Settings → Spending limit**. It shows the credits you've used this month and today.
+2. In **Each day, up to (credits)**, enter a whole number. Your daily limit starts at 1,000 credits. You can set it as high as 5,000, but not lower than 250 (what one task can set aside), and not above your plan's monthly credits.
+3. Choose **Save limit**.
 
-A task reserves enough credits for one run before it starts. In this App release, Fast reserves 100 credits and Thorough reserves 250. The unused portion becomes available when the task finishes. For example, with 150 credits left today, a Fast task can fit while a Thorough task needs more room.
+The information mark beside **Spending limit** shows when this month's count and today's count start again, in your time zone. Your monthly count starts again on your plan's renewal date. Your daily limit stays as you set it.
 
-If a task stops at a limit, follow **See your limits in Settings**. Check whether it is today's cap or the monthly allowance, and when it resets. If other tasks are using the available credits, let them finish before you try again.
+## Use your own AI provider key on Pro
 
-## Use your own model key on Pro
+On Pro, **Settings** shows **Your own AI provider key**.
 
-Open the model key control in **Settings** to save or remove a key. With your key active, the provider bills your account for the agent's model calls. Memory and other platform work can still use credits, and a run still needs available credits to start. If a plan change disables your key, the App keeps it encrypted and offers to remove it.
+1. Choose **Anthropic** or **OpenAI** and paste an API key from that provider.
+2. Choose **Save key**. The App checks the key with the provider before saving it.
+
+With your key saved, your agents answer using it, and the provider bills you for what they use. Web searches and background work still use credits from your plan. To stop using the key, choose **Remove**.
+
+If you move from Pro to Plus, your agents go back to our models and your key isn't used. The key stays encrypted until you choose **Remove the key** in Settings.
+
+A Platform developer organization has its own credits and limits. [Platform usage and launch](/platform/usage-and-launch)

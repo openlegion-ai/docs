@@ -1,29 +1,66 @@
 ---
-title: "Connect accounts and approve actions"
+title: "Connect apps and approve actions"
 sidebarTitle: "Connections and approvals"
-description: "Grant access to Calendar and Drive, manage a custom server and decide what an agent may do."
+description: "Connect Google and 82 other apps, add your own MCP server, and decide what your agent may do."
 ---
 
-Signing in to the App opens your workspace. Connecting Google gives an agent permission to work with your Calendar and Drive. You can do this when the Assistant first needs the account.
+Connecting an app lets your agents work with your information in it. You can connect 83 apps, including Google Calendar and Drive, and add your own MCP server. You don't have to set anything up first: the Assistant asks in the chat when a task needs an app.
 
-## Connect an account
+## Connect an app
 
-1. Ask the Assistant “What's on my calendar this week?” Choose **Connect** on its request, or open **Apps** and choose Google under **Available**.
-2. Choose the Google account that holds the information you want the Assistant to use. Review the requested permissions and complete consent.
-3. Return to the chat to see the answer. To check which account you connected, open **Apps → Connected**.
+1. Ask the Assistant something that needs the app, such as "What's on my calendar this week?" Choose **Connect** on its request. Or open **Apps** and find the app under **Available**.
+2. Sign in to the app in the new window or tab, and review the permissions it asks for.
+3. Go back to the chat to see the answer. To check which account you connected, open **Apps → Connected**.
 
-When an account needs your permission again, choose **Reconnect** and complete consent. To remove the agent's access, choose **Disconnect** in **Apps**.
+If a connect request says your assistant read content from outside before asking, connect the app only if you asked for this.
+
+### What you can connect
+
+The **Available** list has 83 apps. Use **Search apps** to find one. Some examples:
+
+| Kind of work | Examples |
+| --- | --- |
+| Calendar and files | Google Calendar and Drive, Dropbox, Calendly |
+| Docs and tasks | Notion, Atlassian, Linear, ClickUp, monday.com, Airtable, Todoist |
+| Customers and support | Attio, Pipedrive, Close, Intercom |
+| Meetings | Fireflies, Granola |
+| Money | Stripe, Ramp, Brex, Square |
+| Design | Figma, Miro, Lucid |
+| Analytics | PostHog, Mixpanel, Amplitude |
+| Marketing and websites | Buffer, Klaviyo, Semrush, Ahrefs, Webflow, Wix |
+| Developer tools | GitLab, Vercel, Supabase, Sentry, Datadog, Cloudflare |
 
 ### Add your own MCP server
 
-If you run a compatible remote Model Context Protocol (MCP) server, use **Add your own** on the Apps page. Enter its HTTPS address and complete the connection steps. The server appears under **Connected**. Every call to a tool on a server you add this way asks for your approval, including reads.
+If you run a remote Model Context Protocol (MCP) server, choose **Add your own server** at the end of the **Available** list. Enter its address, which starts with `https://`, and an optional name. Choose **Add server** and finish the steps in the new window. The server appears under **Connected**.
+
+Every tool on a server you add yourself asks for your OK before it runs, including tools that only read.
+
+### Reconnect or disconnect
+
+When an app shows **Needs reconnecting**, choose **Reconnect** and sign in again. To remove your agents' access to an app, choose **Disconnect** in **Apps**.
+
+## What your agent asks you first
+
+Your agent does most work on its own. It asks you first before it:
+
+- **Sends something or reaches other people.** For example, an email to you, or a calendar event with guests.
+- **Deletes or replaces something.** For example, deleting a calendar event or replacing a Drive file's contents.
+- **Changes something in a connected app.** Tools that create, update, send or pay in a connected app ask first. Google is the exception for things only you see: the agent can add a calendar event without guests, or create a new Drive file, on its own.
+- **Uses a new website in its browser.** It asks once for each site. [Let your agent use a browser](/app/browser)
+
+Reading runs on its own: searching the web, opening web pages, and reading your calendar and Drive. Many connected apps' read tools run on their own too, but some apps ask before reading. And once your agent has read outside content during a task, such as a web page or a file, it may ask before steps it would otherwise take on its own.
 
 ## Decide on a proposed action
 
-Try asking the Assistant to email you a summary of a brief. This sends to your own sign-in address. The card shows the proposed subject and message so you can read what would leave the chat.
+When your agent needs your OK, its chat shows a card with what it wants to do. The agent's row in the sidebar shows that it needs you. Try asking the Assistant to email you a summary of a brief. The email goes only to your sign-in address. The card shows the message so you can read what would leave the chat.
 
-- **Approve** allows that specific action. Look for the result in the conversation to confirm the send completed.
+- **Approve** allows that one action. Look for the result in the conversation to confirm it worked.
 - **Reject** drops the proposal. To change the wording, reject it, describe your edit and review the new request.
-- If a request has expired, ask the Assistant again to get a fresh proposal. If you approve while the agent is paused, resume it from the menu beside its name.
+- If a request has expired, ask again to get a fresh proposal. If you approve while the agent is paused, resume it from the **…** menu beside its name.
 
-When an agent asks for an API key, use the secure form it opens. Keep the value out of the conversation. A connection request grants access to an account. An approval authorizes the particular action on its card.
+To get an email when an agent is waiting for you, turn on notifications. [Choose when to hear from an agent](/app/settings-and-data)
+
+## Save an API key
+
+When an agent asks for an API key or another secret, use the secure form it opens. Never paste a key or password into the chat. Connecting an app gives access to that account. An approval allows only the one action on its card.

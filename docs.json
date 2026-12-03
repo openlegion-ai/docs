@@ -36,6 +36,7 @@
             "pages": [
               "app/chat-and-files",
               "app/connections-and-approvals",
+              "app/browser",
               "app/agents-and-schedules"
             ]
           },
@@ -79,7 +80,7 @@
     "links": [
       {
         "label": "App sign-in",
-        "href": "https://openlegion-app.vercel.app/sign-in"
+        "href": "https://app.openlegion.ai/sign-in"
       },
       {
         "label": "Platform console",
